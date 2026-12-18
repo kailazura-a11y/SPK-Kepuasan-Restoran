@@ -1,0 +1,5 @@
+# Versi minimum yang diuji secara desain; sesuaikan dengan lingkungan Anda
+streamlit>=1.30
+pandas>=1.5
+numpy>=1.23
+scikit-learn>=1.1

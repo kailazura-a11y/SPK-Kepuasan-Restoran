@@ -1,0 +1,7 @@
+CustomerID,Age,Gender,Income,VisitFrequency,AverageSpend,PreferredCuisine,TimeOfVisit,GroupSize,DiningOccasion,MealType,OnlineReservation,DeliveryOrder,LoyaltyProgramMember,WaitTime
+9001,25,Female,60000,Weekly,45.5,Italian,Dinner,2,Casual,Dine-in,1,0,1,12.0
+9002,16,Male,50000,Daily,30.0,Chinese,Lunch,3,Casual,Dine-in,0,0,0,20.0
+9003,40,Other,70000,Monthly,60.0,Indian,Breakfast,4,Business,Takeaway,0,1,0,35.0
+9004,35,Male,80000,Weekly,50.0,Mexican,Dinner,12,Celebration,Dine-in,1,0,1,-5.0
+9005,50,Female,"",Rarely,75.0,American,Lunch,2,Casual,Takeaway,2,0,0,15.0
+9006,29,Male,90000,Weekly,55.0,Italian,Dinner,3,Casual,Dine-in,0,1,1,75.0

@@ -1,0 +1,11 @@
+CustomerID,Age,Gender,Income,VisitFrequency,AverageSpend,PreferredCuisine,TimeOfVisit,GroupSize,DiningOccasion,MealType,OnlineReservation,DeliveryOrder,LoyaltyProgramMember,WaitTime,SkorPeluangPuasTinggi,Ditandai_Prioritas
+655,19,Male,43623,Rarely,115.41,American,Dinner,1,Casual,Dine-in,0,0,0,57.52,0.02,Tidak
+660,20,Female,131104,Weekly,120.24,Indian,Lunch,6,Business,Dine-in,0,0,0,7.93,0.4336,Tidak
+665,59,Male,94208,Weekly,132.99,Italian,Dinner,8,Casual,Dine-in,0,0,1,55.05,0.3215,Tidak
+670,59,Female,123325,Weekly,63.94,Chinese,Dinner,4,Casual,Takeaway,1,0,1,2.67,0.7766,Ya
+675,40,Female,85259,Monthly,61.46,Indian,Dinner,9,Business,Dine-in,0,1,1,12.83,0.3839,Tidak
+680,51,Male,105609,Rarely,12.69,Chinese,Dinner,6,Business,Takeaway,1,0,0,24.07,0.0506,Tidak
+685,18,Female,25148,Weekly,173.87,American,Lunch,3,Celebration,Takeaway,0,1,0,55.66,0.2708,Tidak
+690,38,Female,35769,Rarely,72.33,Italian,Lunch,1,Celebration,Dine-in,0,0,1,45.12,0.1714,Tidak
+695,19,Male,122435,Rarely,117.01,Indian,Breakfast,8,Casual,Takeaway,0,0,1,45.28,0.032,Tidak
+700,38,Female,83286,Monthly,79.24,Italian,Breakfast,3,Business,Takeaway,0,0,0,23.09,0.0496,Tidak
